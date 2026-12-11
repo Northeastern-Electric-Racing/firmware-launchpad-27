@@ -13,9 +13,10 @@ defmt-rtt = "1"
 cortex-m = { version = "0.7", features = ["inline-asm", "critical-section-single-core"] }
 cortex-m-rt = "0.7"
 embassy-sync = "0.8.0"
+static_cell = "2.1.0"
 embassy-futures = "0.1.2"
 lsm6dsv16x-rs = "2.1.0"
 embedded-hal-bus = { version = "0.3.0", features = ["async"] }
 embedded-hal-async = "1.0.0"
-embedded-sht3x = "0.2.0"
+embedded-sht3x = { version = "0.2.0", features = ["async"] }
 panic-probe = "1.0.0"
